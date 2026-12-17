@@ -1,13 +1,13 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-11-24 05:36:35.833173 UTC
+// 2026-12-17 05:46:53.043294800 UTC
 
 pub const cs2_dumper = struct {
     pub const offsets = struct {
         // Module: client.dll
         pub const client_dll = struct {
             pub const dwCSGOInput: usize = 0x2574560;
-            pub const dwEntityList: usize = 0x27145B0;
-            pub const dwGameEntitySystem: usize = 0x27145B0;
+            pub const dwEntityList: usize = 0x2714590;
+            pub const dwGameEntitySystem: usize = 0x2714590;
             pub const dwGameEntitySystem_highestEntityIndex: usize = 0x2120;
             pub const dwGameRules: usize = 0x255E3F8;
             pub const dwGlobalVars: usize = 0x222AAD0;
@@ -25,7 +25,7 @@ pub const cs2_dumper = struct {
         };
         // Module: engine2.dll
         pub const engine2_dll = struct {
-            pub const dwBuildNumber: usize = 0x6B2D1C;
+            pub const dwBuildNumber: usize = 0x6B2D18;
             pub const dwNetworkGameClient: usize = 0x9AFB70;
             pub const dwNetworkGameClient_clientTickCount: usize = 0x398;
             pub const dwNetworkGameClient_deltaTick: usize = 0x24C;
@@ -34,8 +34,8 @@ pub const cs2_dumper = struct {
             pub const dwNetworkGameClient_maxClients: usize = 0x240;
             pub const dwNetworkGameClient_serverTickCount: usize = 0x24C;
             pub const dwNetworkGameClient_signOnState: usize = 0x230;
-            pub const dwWindowHeight: usize = 0x9B42D4;
-            pub const dwWindowWidth: usize = 0x9B42D0;
+            pub const dwWindowHeight: usize = 0x9B42DC;
+            pub const dwWindowWidth: usize = 0x9B42D8;
         };
         // Module: inputsystem.dll
         pub const inputsystem_dll = struct {
@@ -47,7 +47,7 @@ pub const cs2_dumper = struct {
         };
         // Module: soundsystem.dll
         pub const soundsystem_dll = struct {
-            pub const dwSoundSystem: usize = 0x532470;
+            pub const dwSoundSystem: usize = 0x532440;
             pub const dwSoundSystem_engineViewData: usize = 0x6C;
         };
     };
